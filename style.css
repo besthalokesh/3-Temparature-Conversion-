@@ -1,0 +1,71 @@
+/* style.css */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #698199;
+    color: #0e0e0e;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-weight: bold;
+}
+
+.form {
+    background: #82aacf;
+    padding: 25px;
+    margin: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(18, 17, 17, 0.1);
+    width: 300px;
+    text-align: center;
+}
+
+h1 {
+    color: #1a0c4c; /* Deep professional blue */
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+    font-size: 14px;
+}
+
+input[type="number"] {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #0c0c0c;
+    border-radius: 6px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input[type="number"]:focus {
+    border: 1px solid #1e3a8a;
+}
+
+label {
+    font-size: 14px;
+    color: #070707;
+}
+
+button {
+    background: #2563eb; /* Bright blue accent */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #1e40af; /* Darker hover blue */
+}
+
+#results {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #1e3a8a;
+}
